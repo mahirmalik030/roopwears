@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Western Wear Collection — ROOP WEARS</title>
+  <meta name="description" content="Shop contemporary Western wear designed for Pakistani women. Pure linen shirts, tailored trousers, blazers, and modest midi dresses.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-slider">
+      <div class="announcement-slide active">Contemporary Western Silhouettes &bull; Tailored for Everyday Wear</div>
+    </div>
+  </div>
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="header-left">
+        <button class="hamburger-btn" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" fill="none"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <button class="search-toggle-btn" aria-label="Open search">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span>Search</span>
+        </button>
+      </div>
+
+      <a href="index.html" class="brand-logo-wrap">
+        <img src="assets/logo-dark.png" alt="ROOP" class="brand-logo-img">
+        <span class="brand-subtext">WEARS</span>
+      </a>
+
+      <div class="header-right">
+        <a href="customized-outfits.html" class="header-action-btn" title="Custom Orders" style="font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 600; text-transform: uppercase;">Custom</a>
+        <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="header-action-btn" aria-label="DM us on Instagram" title="DM us on Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav" aria-label="Main Navigation">
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+        <li class="nav-item"><a href="collections.html" class="nav-link">Collections</a></li>
+        <li class="nav-item"><a href="women.html" class="nav-link active">Women</a></li>
+        <li class="nav-item"><a href="exclusive.html" class="nav-link">Exclusive</a></li>
+        <li class="nav-item"><a href="sale.html" class="nav-link sale-link">Sale</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Backdrop & Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <a href="index.html" class="brand-logo-wrap"><img src="assets/logo-dark.png" alt="ROOP" style="height: 28px;"><span class="brand-subtext" style="font-size: 0.55rem;">WEARS</span></a>
+      <button class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+    </div>
+    <div class="drawer-tabs">
+      <button class="drawer-tab active" data-tab="menu">Menu</button>
+      <button class="drawer-tab" data-tab="categories">Categories</button>
+    </div>
+    <div class="drawer-tab-pane active" id="drawer-pane-menu">
+      <ul class="drawer-menu-list">
+        <li class="drawer-menu-item"><a href="index.html" class="drawer-menu-link">Home</a></li>
+        <li class="drawer-menu-item"><a href="shop.html" class="drawer-menu-link">Shop All</a></li>
+        <li class="drawer-menu-item"><a href="western-wear.html" class="drawer-menu-link">Western Wear</a></li>
+        <li class="drawer-menu-item"><a href="eastern-wear.html" class="drawer-menu-link">Eastern Wear</a></li>
+        <li class="drawer-menu-item"><a href="co-ords.html" class="drawer-menu-link">Co-ord Sets</a></li>
+        <li class="drawer-menu-item"><a href="customized-outfits.html" class="drawer-menu-link">Customized Outfits</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-modal-content">
+      <div class="search-header-row">
+        <span style="font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-taupe); font-weight: 600;">Search ROOP WEARS</span>
+        <button id="search-close-btn" style="font-size: 1.5rem; color: var(--color-espresso);">&times;</button>
+      </div>
+      <div class="search-input-wrap">
+        <input type="text" id="site-search-input" class="search-input" placeholder="Search by dress, shirt, co-ord, color..." autocomplete="off">
+        <button id="search-clear-btn" class="search-clear-btn">&times;</button>
+      </div>
+      <div class="search-results-list" id="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- MAIN CATEGORY CONTENT -->
+  <main class="container section-spacing">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li>Western Wear</li>
+      </ol>
+    </nav>
+
+    <!-- Editorial Hero Header -->
+    <div style="background-color: var(--color-ivory); padding: clamp(40px, 5vw, 64px) 24px; text-align: center; margin-bottom: 40px; border: 1px solid var(--color-border);">
+      <span class="section-subtitle">Modern Silhouettes</span>
+      <h1 class="section-title">Western Wear</h1>
+      <p class="section-desc">Clean architectural tailoring, relaxed linen popovers, pleated wide-leg trousers, and versatile layering pieces designed for student and workplace life.</p>
+    </div>
+
+    <!-- Active Filter Chips & Toolbar -->
+    <div class="shop-toolbar">
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <span id="product-count-label" style="font-size: 0.88rem; font-weight: 600; color: var(--color-espresso);">Showing products...</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <label for="sort-products-select" style="font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-taupe); font-weight: 600;">Sort By:</label>
+        <select id="sort-products-select" class="sort-select">
+          <option value="featured">Featured</option>
+          <option value="newest">Newest</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="active-filter-chips" id="active-chips-container"></div>
+
+    <div class="shop-layout">
+      <!-- Filter Sidebar -->
+      <aside class="shop-sidebar">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--color-border);">
+          <span style="font-size: 0.88rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;">Western Filters</span>
+          <button id="clear-filters-btn" class="btn-link" style="font-size: 0.75rem; color: var(--color-taupe);">Clear All</button>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-header"><span class="filter-group-title">Garment Type</span></div>
+          <div class="filter-checkbox-list">
+            <label class="filter-label"><input type="checkbox" name="subcategory" value="Shirts"> Shirts & Blouses</label>
+            <label class="filter-label"><input type="checkbox" name="subcategory" value="Trousers"> Wide-Leg Trousers</label>
+            <label class="filter-label"><input type="checkbox" name="subcategory" value="Dresses"> Dresses</label>
+            <label class="filter-label"><input type="checkbox" name="subcategory" value="Blazers"> Blazers & Outerwear</label>
+            <label class="filter-label"><input type="checkbox" name="subcategory" value="Tops"> Layering Tops</label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-header"><span class="filter-group-title">Sizes</span></div>
+          <div class="size-chips-grid">
+            <button class="size-chip-btn" data-size="XS">XS</button>
+            <button class="size-chip-btn" data-size="S">S</button>
+            <button class="size-chip-btn" data-size="M">M</button>
+            <button class="size-chip-btn" data-size="L">L</button>
+            <button class="size-chip-btn" data-size="XL">XL</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-header"><span class="filter-group-title">Price Range (PKR)</span></div>
+          <div class="price-slider-wrap">
+            <div class="price-inputs-row">
+              <input type="number" id="price-min" class="price-input" value="0">
+              <span>to</span>
+              <input type="number" id="price-max" class="price-input" value="15000">
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Grid -->
+      <div>
+        <div class="product-grid" id="shop-product-grid"></div>
+        <div id="shop-empty-state" style="display: none; padding: 64px 24px; text-align: center;">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 12px;">No styles found</h3>
+          <p style="color: var(--color-taupe); margin-bottom: 24px;">Try resetting your filters or request a customized Western piece.</p>
+          <a href="customized-outfits.html" class="btn btn-primary">Design Custom Outfit</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Quick View Modal -->
+  <div class="quick-view-modal" id="quick-view-modal">
+    <div class="quick-view-dialog">
+      <button class="quick-view-close" onclick="closeQuickView()">&times;</button>
+      <div class="quick-view-media"><img id="qv-img" src="" alt="Product"></div>
+      <div class="quick-view-body">
+        <span id="qv-category" class="product-category-tag"></span>
+        <h2 id="qv-title" class="product-title" style="font-size: 1.8rem; margin-bottom: 8px;"></h2>
+        <div id="qv-price" class="product-price" style="font-size: 1.25rem; margin-bottom: 16px;"></div>
+        <p id="qv-desc" style="font-size: 0.9rem; color: var(--color-taupe); margin-bottom: 24px; line-height: 1.6;"></p>
+        <div style="margin-bottom: 20px;">
+          <div class="pdetail-option-label">Select Size</div>
+          <div class="pdetail-sizes-row" id="qv-sizes"></div>
+        </div>
+        <div style="display: flex; gap: 12px; margin-top: auto;">
+          <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram-dm" style="flex: 1; padding: 12px 18px; font-size: 0.78rem;">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            <span>DM on Instagram</span>
+          </a>
+          <a id="qv-view-detail-btn" href="#" class="btn btn-secondary">Full Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-logo-wrap"><img src="assets/logo-gold.png" alt="ROOP" class="footer-logo-img"><span class="brand-subtext" style="color: var(--color-gold-light); display: block;">WEARS</span></a>
+          <p class="footer-desc">Creating customizable, Pinterest-inspired designs for students, working women, and stay-at-home moms. DM us to get an affordable customized outfit.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="western-wear.html">Western Wear</a></li>
+            <li><a href="eastern-wear.html">Eastern Wear</a></li>
+            <li><a href="co-ords.html">Co-ord Sets</a></li>
+            <li><a href="customized-outfits.html">Custom Outfits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="size-guide.html">Size Guide</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Information</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="reviews.html">Customer Reviews</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 ROOP WEARS. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Instagram -->
+  <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="floating-instagram" aria-label="DM us on Instagram">
+    <div class="floating-instagram-icon"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></div>
+    <span class="floating-instagram-text">DM on Instagram</span>
+  </a>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initShopFilters('Western Wear');
+      const params = new URLSearchParams(window.location.search);
+      const sub = params.get('sub');
+      if (sub) {
+        toggleArrayFilter('subcategories', sub, true);
+        const cb = document.querySelector(`input[name="subcategory"][value="${sub}"]`);
+        if (cb) cb.checked = true;
+      }
+      applyFilters();
+    });
+  </script>
+</body>
+</html>

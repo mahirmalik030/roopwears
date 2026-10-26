@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — ROOP WEARS</title>
+  <meta name="description" content="View product specifications, fabric composition, available sizing, and styling advice for ROOP WEARS pieces.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-slider">
+      <div class="announcement-slide active">Custom Sizing & Tailoring Available on All Orders &bull; DM on Instagram</div>
+      <div class="announcement-slide">Free Delivery Across Pakistan on Orders Over PKR 5,000</div>
+    </div>
+  </div>
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="header-left">
+        <button class="hamburger-btn" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" fill="none"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <button class="search-toggle-btn" aria-label="Open search">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span>Search</span>
+        </button>
+      </div>
+
+      <a href="index.html" class="brand-logo-wrap">
+        <img src="assets/logo-dark.png" alt="ROOP" class="brand-logo-img">
+        <span class="brand-subtext">WEARS</span>
+      </a>
+
+      <div class="header-right">
+        <a href="customized-outfits.html" class="header-action-btn" title="Custom Orders" style="font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 600; text-transform: uppercase;">Custom</a>
+        <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="header-action-btn" aria-label="DM us on Instagram" title="DM us on Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav" aria-label="Main Navigation">
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+        <li class="nav-item"><a href="collections.html" class="nav-link">Collections</a></li>
+        <li class="nav-item"><a href="women.html" class="nav-link">Women</a></li>
+        <li class="nav-item"><a href="exclusive.html" class="nav-link">Exclusive</a></li>
+        <li class="nav-item"><a href="sale.html" class="nav-link sale-link">Sale</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Backdrop & Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <a href="index.html" class="brand-logo-wrap"><img src="assets/logo-dark.png" alt="ROOP" style="height: 28px;"><span class="brand-subtext" style="font-size: 0.55rem;">WEARS</span></a>
+      <button class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+    </div>
+    <div class="drawer-tabs">
+      <button class="drawer-tab active" data-tab="menu">Menu</button>
+      <button class="drawer-tab" data-tab="categories">Categories</button>
+    </div>
+    <div class="drawer-tab-pane active" id="drawer-pane-menu">
+      <ul class="drawer-menu-list">
+        <li class="drawer-menu-item"><a href="index.html" class="drawer-menu-link">Home</a></li>
+        <li class="drawer-menu-item"><a href="shop.html" class="drawer-menu-link">Shop All</a></li>
+        <li class="drawer-menu-item"><a href="collections.html" class="drawer-menu-link">Collections</a></li>
+        <li class="drawer-menu-item"><a href="western-wear.html" class="drawer-menu-link">Western Wear</a></li>
+        <li class="drawer-menu-item"><a href="eastern-wear.html" class="drawer-menu-link">Eastern Wear</a></li>
+        <li class="drawer-menu-item"><a href="co-ords.html" class="drawer-menu-link">Co-ord Sets</a></li>
+        <li class="drawer-menu-item"><a href="customized-outfits.html" class="drawer-menu-link">Customized Outfits</a></li>
+        <li class="drawer-menu-item"><a href="exclusive.html" class="drawer-menu-link">Exclusive</a></li>
+        <li class="drawer-menu-item"><a href="sale.html" class="drawer-menu-link sale">Sale</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-modal-content">
+      <div class="search-header-row">
+        <span style="font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-taupe); font-weight: 600;">Search ROOP WEARS</span>
+        <button id="search-close-btn" style="font-size: 1.5rem; color: var(--color-espresso);">&times;</button>
+      </div>
+      <div class="search-input-wrap">
+        <input type="text" id="site-search-input" class="search-input" placeholder="Search by dress, shirt, co-ord, color..." autocomplete="off">
+        <button id="search-clear-btn" class="search-clear-btn">&times;</button>
+      </div>
+      <div class="search-results-list" id="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- MAIN PRODUCT DETAIL SECTION -->
+  <main class="container section-spacing">
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" id="breadcrumb-category">Shop</a></li>
+        <li id="breadcrumb-product-name">Product Name</li>
+      </ol>
+    </nav>
+
+    <!-- 3-Part Desktop Editorial Layout -->
+    <div class="product-detail-layout">
+      
+      <!-- LEFT COLUMN: Thumbnails & Specifications & Accordions -->
+      <div class="pdetail-left">
+        <div>
+          <span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-taupe); font-weight: 600; display: block; margin-bottom: 12px;">Gallery Views</span>
+          <div class="pdetail-thumbs-list" id="pdetail-thumbs-container">
+            <!-- Populated via product-detail.js -->
+          </div>
+        </div>
+
+        <div style="margin-top: 16px; border-top: 1px solid var(--color-border); padding-top: 24px;">
+          <h4 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 12px;">Garment Overview</h4>
+          <p id="pdetail-description" style="font-size: 0.9rem; color: var(--color-taupe); line-height: 1.7; margin-bottom: 18px;"></p>
+          
+          <ul style="list-style: none; font-size: 0.85rem; color: var(--color-espresso); display: flex; flex-direction: column; gap: 8px;">
+            <li><strong>Material:</strong> <span id="pdetail-material" style="color: var(--color-taupe);"></span></li>
+            <li><strong>Fit & Silhouette:</strong> <span id="pdetail-fit" style="color: var(--color-taupe);"></span></li>
+            <li><strong>Care Instructions:</strong> <span id="pdetail-care" style="color: var(--color-taupe);"></span></li>
+          </ul>
+        </div>
+
+        <!-- Left Accordion Group -->
+        <div style="margin-top: 20px;">
+          <div class="accordion-item">
+            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+              <span>Delivery & Shipping (PK)</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              Standard courier dispatch across Pakistan within 3 to 5 business days. Free delivery on all orders exceeding PKR 5,000. Cash on delivery & online bank transfer supported.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+              <span>Custom Tailoring Options</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              Need custom sleeve length, trouser inseam, or customized bust measurements? We offer complimentary minor adjustments for students and working professionals. DM us on Instagram or submit our custom inquiry form.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CENTER COLUMN: Large Primary Gallery Image & Zoom -->
+      <div class="pdetail-center">
+        <div class="pdetail-main-img-wrap" title="Click to zoom image">
+          <img id="pdetail-main-img" src="" alt="Main product view" class="pdetail-main-img">
+          <button class="gallery-arrow gallery-prev" onclick="prevGalleryImage()" aria-label="Previous photo">&larr;</button>
+          <button class="gallery-arrow gallery-next" onclick="nextGalleryImage()" aria-label="Next photo">&rarr;</button>
+        </div>
+        <div style="text-align: center; margin-top: 10px; font-size: 0.75rem; color: var(--color-taupe); letter-spacing: 0.08em; text-transform: uppercase;">
+          Click image to expand view
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Purchase Options, Size Selector, Actions -->
+      <div class="pdetail-right">
+        <div>
+          <span id="pdetail-category-tag" class="product-category-tag"></span>
+          <h1 id="pdetail-title" class="pdetail-title"></h1>
+          <div id="pdetail-sku" style="font-size: 0.75rem; color: var(--color-taupe); letter-spacing: 0.06em; margin-top: 4px;"></div>
+        </div>
+
+        <div id="pdetail-price-container" class="pdetail-price-wrap"></div>
+
+        <div style="font-size: 0.8rem; color: #2e7d32; display: flex; align-items: center; gap: 6px; font-weight: 500;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background: #2e7d32;"></span> In Stock & Ready to Dispatch
+        </div>
+
+        <hr style="border: none; border-top: 1px solid var(--color-border); margin: 6px 0;">
+
+        <!-- Color Selector -->
+        <div>
+          <div class="pdetail-option-label">
+            <span>Color: <strong id="selected-color-name" style="color: var(--color-espresso);"></strong></span>
+          </div>
+          <div class="color-swatches-grid" id="pdetail-colors-container"></div>
+        </div>
+
+        <!-- Size Selector -->
+        <div>
+          <div class="pdetail-option-label">
+            <span>Size<span id="selected-size-label"></span></span>
+            <button class="size-guide-link" onclick="openSizeGuideModal()">Size Guide</button>
+          </div>
+          <div class="pdetail-sizes-row" id="pdetail-sizes-container"></div>
+          <div id="size-error-msg" style="display: none; color: var(--color-burgundy); font-size: 0.78rem; margin-top: 6px; font-weight: 500;"></div>
+        </div>
+
+        <!-- Primary Product Action: Instagram DM Button -->
+        <div class="pdetail-instagram-action-wrap">
+          <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram-dm" id="pdetail-instagram-dm-btn" aria-label="DM us on Instagram to enquire or place an order">
+            <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>DM US ON INSTAGRAM</span>
+          </a>
+          <p class="pdetail-instagram-note">Interested in this design? Message us for details and customization.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products: "You May Also Like" -->
+    <section class="section-spacing" style="border-top: 1px solid var(--color-border); margin-top: 64px;">
+      <div class="section-header">
+        <span class="section-subtitle">Complete The Look</span>
+        <h2 class="section-title">You May Also Like</h2>
+      </div>
+      <div class="product-grid" id="related-products-grid">
+        <!-- Rendered via product-detail.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Size Guide Modal Dialog -->
+  <div class="quick-view-modal" id="size-guide-modal">
+    <div class="quick-view-dialog" style="max-width: 720px; display: block; padding: 36px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border-bottom: 1px solid var(--color-border); padding-bottom: 14px;">
+        <h3 style="font-family: var(--font-serif); font-size: 1.8rem;">Standard Size Guide (Inches)</h3>
+        <button style="font-size: 1.5rem;" onclick="closeSizeGuideModal()">&times;</button>
+      </div>
+      <p style="font-size: 0.88rem; color: var(--color-taupe); margin-bottom: 20px;">Measurements shown are garment guidelines in inches. For customized measurements, choose "Custom" or message us on Instagram.</p>
+      
+      <div class="table-responsive">
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Bust (in)</th>
+              <th>Waist (in)</th>
+              <th>Hips (in)</th>
+              <th>Shoulder (in)</th>
+              <th>Shirt Length</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>XS</strong></td><td>34</td><td>28</td><td>37</td><td>14.0</td><td>38</td></tr>
+            <tr><td><strong>S</strong></td><td>36</td><td>30</td><td>39</td><td>14.5</td><td>39</td></tr>
+            <tr><td><strong>M</strong></td><td>39</td><td>33</td><td>42</td><td>15.0</td><td>40</td></tr>
+            <tr><td><strong>L</strong></td><td>42</td><td>36</td><td>45</td><td>15.5</td><td>41</td></tr>
+            <tr><td><strong>XL</strong></td><td>45</td><td>39</td><td>48</td><td>16.0</td><td>42</td></tr>
+            <tr><td><strong>XXL</strong></td><td>48</td><td>42</td><td>51</td><td>16.5</td><td>42</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="text-align: right; margin-top: 20px;">
+        <a href="size-guide.html" class="btn-link">View Full Detailed Size Guide &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal Dialog -->
+  <div class="quick-view-modal" id="image-lightbox-modal" onclick="closeLightbox()">
+    <div style="position: relative; max-width: 90vw; max-height: 90vh;">
+      <button style="position: absolute; top: -36px; right: 0; color: var(--color-white); font-size: 2rem;" onclick="closeLightbox()">&times;</button>
+      <img id="lightbox-img" src="" alt="Enlarged view" style="max-width: 100%; max-height: 85vh; object-fit: contain;">
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-logo-wrap"><img src="assets/logo-gold.png" alt="ROOP" class="footer-logo-img"><span class="brand-subtext" style="color: var(--color-gold-light); display: block;">WEARS</span></a>
+          <p class="footer-desc">Creating customizable, Pinterest-inspired designs for students, working women, and stay-at-home moms. DM us to get an affordable customized outfit.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+            <li><a href="western-wear.html">Western Wear</a></li>
+            <li><a href="eastern-wear.html">Eastern Wear</a></li>
+            <li><a href="co-ords.html">Co-ord Sets</a></li>
+            <li><a href="sale.html" style="color: var(--color-gold-light);">Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="size-guide.html">Size Guide</a></li>
+            <li><a href="track-order.html">Track Your Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Information</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="customized-outfits.html">Custom Outfits</a></li>
+            <li><a href="reviews.html">Customer Reviews</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 ROOP WEARS. All rights reserved.</div>
+        <div class="footer-bottom-links"><a href="about.html">Privacy</a><a href="about.html">Terms</a><a href="size-guide.html">Sizing</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Instagram -->
+  <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="floating-instagram" aria-label="DM us on Instagram">
+    <div class="floating-instagram-icon"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></div>
+    <span class="floating-instagram-text">DM on Instagram</span>
+  </a>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/product-detail.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

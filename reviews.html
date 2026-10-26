@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Reviews & Feedback — ROOP WEARS</title>
+  <meta name="description" content="Read customer experiences and reviews for ROOP WEARS custom tailored outfits, linen shirts, and co-ords across Pakistan.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-slider">
+      <div class="announcement-slide active">Client Reviews &bull; Genuine Experiences &bull; ROOP WEARS</div>
+    </div>
+  </div>
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="header-left">
+        <button class="hamburger-btn" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" fill="none"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <button class="search-toggle-btn" aria-label="Open search">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span>Search</span>
+        </button>
+      </div>
+
+      <a href="index.html" class="brand-logo-wrap">
+        <img src="assets/logo-dark.png" alt="ROOP" class="brand-logo-img">
+        <span class="brand-subtext">WEARS</span>
+      </a>
+
+      <div class="header-right">
+        <a href="customized-outfits.html" class="header-action-btn" title="Custom Orders" style="font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 600; text-transform: uppercase;">Custom</a>
+        <a href="wishlist.html" class="header-action-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          <span class="action-badge wishlist-count-badge" style="display: none;">0</span>
+        </a>
+        <a href="cart.html" class="header-action-btn" aria-label="Shopping Bag">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-2z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="action-badge cart-count-badge" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav" aria-label="Main Navigation">
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+        <li class="nav-item"><a href="collections.html" class="nav-link">Collections</a></li>
+        <li class="nav-item"><a href="women.html" class="nav-link">Women</a></li>
+        <li class="nav-item"><a href="exclusive.html" class="nav-link">Exclusive</a></li>
+        <li class="nav-item"><a href="sale.html" class="nav-link sale-link">Sale</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Backdrop & Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <a href="index.html" class="brand-logo-wrap"><img src="assets/logo-dark.png" alt="ROOP" style="height: 28px;"><span class="brand-subtext" style="font-size: 0.55rem;">WEARS</span></a>
+      <button class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+    </div>
+    <div class="drawer-tabs">
+      <button class="drawer-tab active" data-tab="menu">Menu</button>
+      <button class="drawer-tab" data-tab="categories">Categories</button>
+    </div>
+    <div class="drawer-tab-pane active" id="drawer-pane-menu">
+      <ul class="drawer-menu-list">
+        <li class="drawer-menu-item"><a href="index.html" class="drawer-menu-link">Home</a></li>
+        <li class="drawer-menu-item"><a href="shop.html" class="drawer-menu-link">Shop All</a></li>
+        <li class="drawer-menu-item"><a href="reviews.html" class="drawer-menu-link">Reviews</a></li>
+        <li class="drawer-menu-item"><a href="contact.html" class="drawer-menu-link">Contact</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-modal-content">
+      <div class="search-header-row">
+        <span style="font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-taupe); font-weight: 600;">Search ROOP WEARS</span>
+        <button id="search-close-btn" style="font-size: 1.5rem; color: var(--color-espresso);">&times;</button>
+      </div>
+      <div class="search-input-wrap">
+        <input type="text" id="site-search-input" class="search-input" placeholder="Search by dress, shirt, co-ord, color..." autocomplete="off">
+        <button id="search-clear-btn" class="search-clear-btn">&times;</button>
+      </div>
+      <div class="search-results-list" id="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- MAIN REVIEWS CONTENT -->
+  <main class="container section-spacing">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li>Customer Reviews</li>
+      </ol>
+    </nav>
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 48px;">
+      <span class="section-subtitle">Real Words From Real Wardrobes</span>
+      <h1 class="section-title">Customer Reviews</h1>
+      <p class="section-desc">Read feedback from Pakistani students, corporate professionals, and women styling custom ROOP outfits. <em>(Initial demonstration dataset)</em></p>
+    </div>
+
+    <!-- Rating Summary Hero Box -->
+    <div style="background-color: var(--color-ivory); border: 1px solid var(--color-border); padding: 40px; display: grid; grid-template-columns: 240px 1fr 240px; gap: 36px; align-items: center; margin-bottom: 56px;" class="features-grid">
+      <div style="text-align: center;">
+        <div style="font-family: var(--font-serif); font-size: 4rem; line-height: 1; font-weight: bold; color: var(--color-espresso);">4.8</div>
+        <div style="color: var(--color-gold); font-size: 1.3rem; margin: 8px 0;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div style="font-size: 0.82rem; color: var(--color-taupe);">Based on 48 demonstration reviews</div>
+      </div>
+
+      <!-- Rating Distribution Bars -->
+      <div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 0.8rem;">
+          <span style="width: 40px;">5 Star</span>
+          <div style="flex: 1; height: 6px; background: var(--color-border); border-radius: 3px; overflow: hidden;">
+            <div style="width: 85%; height: 100%; background: var(--color-espresso);"></div>
+          </div>
+          <span style="width: 32px; text-align: right; color: var(--color-taupe);">85%</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 0.8rem;">
+          <span style="width: 40px;">4 Star</span>
+          <div style="flex: 1; height: 6px; background: var(--color-border); border-radius: 3px; overflow: hidden;">
+            <div style="width: 12%; height: 100%; background: var(--color-espresso);"></div>
+          </div>
+          <span style="width: 32px; text-align: right; color: var(--color-taupe);">12%</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 0.8rem;">
+          <span style="width: 40px;">3 Star</span>
+          <div style="flex: 1; height: 6px; background: var(--color-border); border-radius: 3px; overflow: hidden;">
+            <div style="width: 3%; height: 100%; background: var(--color-espresso);"></div>
+          </div>
+          <span style="width: 32px; text-align: right; color: var(--color-taupe);">3%</span>
+        </div>
+      </div>
+
+      <div style="text-align: center;">
+        <a href="#submit-review-card" class="btn btn-primary" style="width: 100%; padding: 12px;">Write a Review</a>
+      </div>
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="reviews-grid" id="reviews-list-container" style="margin-bottom: 64px;">
+      
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The linen co-ord set looked lovely, and the overall style was exactly what I wanted. Understated and versatile for university lectures."</p>
+        <div class="review-author">
+          <span class="review-name">Ayesha Khan</span>
+          <span class="review-item-tag">Lahore &bull; The Everyday Linen Co-ord</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"A beautiful everyday style with a lovely, understated look. The design felt fresh and versatile. It is hard to find modest cuts tailored so cleanly."</p>
+        <div class="review-author">
+          <span class="review-name">Fatima Ahmed</span>
+          <span class="review-item-tag">Karachi &bull; Classic Wide-Leg Trousers</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Helpful communication over Instagram DM and a design that suited my preference. Custom length adjustment was spot-on. Looking forward to the winter drop."</p>
+        <div class="review-author">
+          <span class="review-name">Mahnoor Ali</span>
+          <span class="review-item-tag">Islamabad &bull; Custom Bespoke Outfit</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The linen shirt is an instant staple. Breathable for hot afternoons and layers so nicely over a mock neck for meetings."</p>
+        <div class="review-author">
+          <span class="review-name">Zainab Sheikh</span>
+          <span class="review-item-tag">Faisalabad &bull; Everyday Linen Shirt</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Ordered the terracotta ribbed knit set. Super cozy, stretchy, and high quality finishing. Received tons of compliments at campus."</p>
+        <div class="review-author">
+          <span class="review-name">Hira Malik</span>
+          <span class="review-item-tag">Rawalpindi &bull; Terracotta Ribbed Knit Co-ord</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The embroidery on the Raw Silk Kurta is delicate and champagne-gold, not loud or flashy. Exactly the aesthetic I was searching for."</p>
+        <div class="review-author">
+          <span class="review-name">Sana Iqbal</span>
+          <span class="review-item-tag">Multan &bull; Raw Silk Embroidered Kurta</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Review Submission Form -->
+    <div id="submit-review-card" class="custom-form-card" style="max-width: 720px; margin: 0 auto;">
+      <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 8px; text-align: center;">Share Your Experience</h3>
+      <p style="font-size: 0.88rem; color: var(--color-taupe); text-align: center; margin-bottom: 28px;">
+        Leave your review below. In this frontend demo, your feedback will appear immediately on this page.
+      </p>
+
+      <form id="new-review-form" onsubmit="handleReviewSubmit(event)">
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="rev-name">Your Display Name *</label>
+            <input type="text" id="rev-name" class="form-control" placeholder="e.g. Maryam Tariq" required>
+          </div>
+          <div class="form-group">
+            <label for="rev-city">City / Region *</label>
+            <input type="text" id="rev-city" class="form-control" placeholder="e.g. Lahore" required>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="rev-item">Garment / Outfit *</label>
+            <input type="text" id="rev-item" class="form-control" placeholder="e.g. Linen Co-ord Set" required>
+          </div>
+          <div class="form-group">
+            <label for="rev-rating">Rating (Stars) *</label>
+            <select id="rev-rating" class="form-control" required>
+              <option value="5">&#9733;&#9733;&#9733;&#9733;&#9733; 5 Stars (Exceptional)</option>
+              <option value="4">&#9733;&#9733;&#9733;&#9733; 4 Stars (Very Good)</option>
+              <option value="3">&#9733;&#9733;&#9733; 3 Stars (Good)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="rev-text">Your Review *</label>
+          <textarea id="rev-text" class="form-control" placeholder="Share your thoughts on the silhouette, fabric texture, and fit..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+          Submit Review
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-logo-wrap"><img src="assets/logo-gold.png" alt="ROOP" class="footer-logo-img"><span class="brand-subtext" style="color: var(--color-gold-light); display: block;">WEARS</span></a>
+          <p class="footer-desc">Creating customizable, Pinterest-inspired designs for students, working women, and stay-at-home moms. DM us to get an affordable customized outfit.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="western-wear.html">Western Wear</a></li>
+            <li><a href="eastern-wear.html">Eastern Wear</a></li>
+            <li><a href="co-ords.html">Co-ord Sets</a></li>
+            <li><a href="sale.html" style="color: var(--color-gold-light);">Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="size-guide.html">Size Guide</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Information</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="customized-outfits.html">Custom Outfits</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 ROOP WEARS. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Instagram -->
+  <a href="https://www.instagram.com/roop__wears/" target="_blank" rel="noopener noreferrer" class="floating-instagram" aria-label="DM us on Instagram">
+    <div class="floating-instagram-icon"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></div>
+    <span class="floating-instagram-text">DM on Instagram</span>
+  </a>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function handleReviewSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('rev-name').value;
+      const city = document.getElementById('rev-city').value;
+      const item = document.getElementById('rev-item').value;
+      const rating = document.getElementById('rev-rating').value;
+      const text = document.getElementById('rev-text').value;
+
+      const stars = '&#9733;'.repeat(rating);
+
+      const card = document.createElement('div');
+      card.className = 'review-card';
+      card.innerHTML = `
+        <div class="review-stars">${stars}</div>
+        <p class="review-text">"${text}"</p>
+        <div class="review-author">
+          <span class="review-name">${name}</span>
+          <span class="review-item-tag">${city} &bull; ${item}</span>
+        </div>
+      `;
+
+      const list = document.getElementById('reviews-list-container');
+      list.prepend(card);
+
+      document.getElementById('new-review-form').reset();
+      showToast('Thank you! Your review has been added to the session.');
+      card.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

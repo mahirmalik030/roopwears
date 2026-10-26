@@ -1,0 +1,254 @@
+/* ==========================================================================
+   ROOP WEARS — RESPONSIVE MEDIA QUERIES (responsive.css)
+   Breakpoints: 1200px, 992px, 768px, 480px, 360px
+   ========================================================================== */
+
+/* Large Desktops (<= 1200px) */
+@media (max-width: 1200px) {
+  .mega-container {
+    grid-template-columns: repeat(3, 1fr) 240px;
+    gap: 24px;
+    padding: 0 24px;
+  }
+  
+  .mega-col:nth-child(4) {
+    display: none;
+  }
+  
+  .product-grid {
+    gap: 24px 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+/* Tablets & Small Desktops (<= 992px) */
+@media (max-width: 992px) {
+  :root {
+    --header-height: 74px;
+  }
+
+  .header-top {
+    padding: 12px 20px;
+  }
+
+  .hamburger-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .footer-brand-col {
+    grid-column: span 2;
+  }
+
+  /* Quick View Dialog */
+  .quick-view-dialog {
+    grid-template-columns: 1fr;
+    max-height: 85vh;
+  }
+
+  .quick-view-media {
+    max-height: 380px;
+  }
+
+  .quick-view-body {
+    padding: 24px;
+  }
+}
+
+/* Tablets & Large Mobiles (<= 768px) */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .section-spacing {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+  }
+
+  .section-spacing-sm {
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+  }
+
+  .search-toggle-btn span {
+    display: none; /* Icon only on mobile */
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 12px;
+  }
+
+  .product-title {
+    font-size: 1.02rem;
+  }
+
+  .product-price {
+    font-size: 0.88rem;
+  }
+
+  .card-quick-view-btn {
+    display: none; /* Use direct click-to-detail on touch screens */
+  }
+
+  /* Floating Instagram Button mobile adjustment — elevated above platform badges */
+  .floating-instagram {
+    right: 18px;
+    bottom: 84px; /* Safely above Netlify badge on mobile viewports */
+    z-index: 990;
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    border-radius: 50%;
+    justify-content: center;
+    border: 1.5px solid var(--color-pink-dusty);
+    background-color: var(--color-white);
+    box-shadow: 0 4px 18px rgba(245, 99, 136, 0.22);
+  }
+
+  .floating-instagram-text {
+    display: none;
+  }
+
+  .scroll-top-btn {
+    right: 18px;
+    bottom: 140px; /* Stacked cleanly above floating Instagram on mobile */
+    width: 40px;
+    height: 40px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form .btn {
+    width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-brand-col {
+    grid-column: span 1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .search-modal {
+    padding-top: 0;
+    align-items: stretch;
+  }
+
+  .search-modal-content {
+    max-height: 100vh;
+    height: 100vh;
+    padding: 24px 18px;
+  }
+
+  .search-results-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Standard Mobile Phones (<= 480px) */
+@media (max-width: 480px) {
+  .header-top {
+    padding: 10px 14px;
+  }
+
+  .brand-logo-img {
+    height: 30px;
+  }
+
+  .brand-subtext {
+    font-size: 0.55rem;
+    letter-spacing: 0.28em;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .header-action-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 8px;
+  }
+
+  .product-info {
+    padding-top: 10px;
+  }
+
+  .product-title {
+    font-size: 0.95rem;
+    margin-bottom: 3px;
+  }
+
+  .badge {
+    font-size: 0.6rem;
+    padding: 3px 6px;
+  }
+
+  .card-wishlist-btn {
+    width: 28px;
+    height: 28px;
+    top: 8px;
+    right: 8px;
+  }
+
+  .card-wishlist-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .toast {
+    min-width: 90vw;
+    font-size: 0.8rem;
+  }
+}
+
+/* Ultra-Compact Mobile Phones (360px & below) */
+@media (max-width: 360px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .header-left {
+    gap: 8px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
