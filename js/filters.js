@@ -11,6 +11,7 @@ let activeFilters = {
   sizes: [],
   colors: [],
   styles: [],
+  search: '',
   minPrice: 0,
   maxPrice: 15000,
   inStockOnly: false,
@@ -124,6 +125,7 @@ function resetAllFilters() {
     sizes: [],
     colors: [],
     styles: [],
+    search: '',
     minPrice: 0,
     maxPrice: 15000,
     inStockOnly: false,
@@ -176,6 +178,19 @@ function applyFilters() {
   // 5. Filter by style
   if (activeFilters.styles.length > 0) {
     products = products.filter(p => activeFilters.styles.includes(p.style));
+  }
+
+  // 5b. Filter by keyword query (e.g. ?q=Embroidered, ?q=Silk, ?q=Velvet)
+  if (activeFilters.search) {
+    const q = activeFilters.search.toLowerCase();
+    products = products.filter(p =>
+      p.name.toLowerCase().includes(q) ||
+      p.category.toLowerCase().includes(q) ||
+      p.subcategory.toLowerCase().includes(q) ||
+      p.description.toLowerCase().includes(q) ||
+      p.material.toLowerCase().includes(q) ||
+      p.style.toLowerCase().includes(q)
+    );
   }
 
   // 6. Filter by price
@@ -252,6 +267,23 @@ function renderActiveFilterChips() {
       applyFilters();
     });
   });
+
+  activeFilters.styles.forEach(style => {
+    chipsHTML += createChipHTML(style, () => {
+      activeFilters.styles = activeFilters.styles.filter(s => s !== style);
+      const cb = document.querySelector(`input[name="style"][value="${style}"]`);
+      if (cb) cb.checked = false;
+      applyFilters();
+    });
+  });
+
+  if (activeFilters.search) {
+    const searchLabel = activeFilters.search;
+    chipsHTML += createChipHTML(searchLabel, () => {
+      activeFilters.search = '';
+      applyFilters();
+    });
+  }
 
   activeFilters.sizes.forEach(sz => {
     chipsHTML += createChipHTML(`Size: ${sz}`, () => {

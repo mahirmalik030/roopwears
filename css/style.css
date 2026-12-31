@@ -7,7 +7,7 @@
 
 :root {
   /* Brand Color Palette — ROOP WEARS Soft Pink Luxury Palette */
-  --color-pink-blush: #FCE6EC;      /* Very light blush pink */
+  --color-pink-blush: #FCE6EC;      /* Very light blush pink (Main page background) */
   --color-pink-pastel: #FAC1D0;     /* Soft pastel pink */
   --color-pink-dusty: #F7ABC2;      /* Dusty light pink */
   --color-pink-rose: #F789A8;       /* Rose pink */
@@ -18,13 +18,18 @@
   --color-charcoal: #292522;        /* Dark charcoal for text */
   --color-espresso: #292522;        /* Alias for text compatibility */
   --color-taupe: #78706D;           /* Muted warm charcoal-taupe for secondary text */
-  --color-border: #EAE4E5;          /* Light neutral border */
+  --color-border: #EAE4E5;          /* Subtle pink-gray border */
   --color-border-subtle: #F6EFF1;   /* Subtle divider */
   --color-surface-hover: #FCE6EC;   /* Very light blush hover */
   --color-backdrop: rgba(41, 37, 34, 0.45);
 
+  /* Page Backgrounds — Soft Pink Atmosphere */
+  --color-bg-main: #FCE6EC;         /* Main page background */
+  --color-bg-light-pink: #FFF0F4;   /* Very light pink sections & subtle variation */
+  --color-border-pink-gray: #EAE4E5;/* Subtle pink-gray borders */
+
   /* Semantic Token Mapping to Cascade Soft Pink */
-  --color-ivory: #FCE6EC;           /* Very light blush pink */
+  --color-ivory: #FFF0F4;           /* Very light pink sections / subtle variation */
   --color-beige: #FAC1D0;           /* Soft pastel pink */
   --color-gold: #F56388;            /* Rich soft pink accent */
   --color-gold-light: #FAC1D0;      /* Soft pastel pink */
@@ -76,7 +81,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--color-white);
+  background-color: var(--color-bg-main);
   color: var(--color-espresso);
   line-height: 1.6;
   letter-spacing: 0.01em;
@@ -389,7 +394,7 @@ button {
   top: 0;
   left: 0;
   right: 0;
-  background-color: var(--color-white);
+  background-color: var(--color-bg-main);
   z-index: 100;
   border-bottom: 1px solid var(--color-border);
   transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
@@ -397,7 +402,7 @@ button {
 
 .site-header.scrolled {
   box-shadow: var(--shadow-subtle);
-  background-color: rgba(255, 255, 255, 0.98);
+  background-color: rgba(252, 230, 236, 0.98);
   backdrop-filter: blur(8px);
 }
 
@@ -518,7 +523,7 @@ button {
 /* Desktop Navigation Menu */
 .desktop-nav {
   border-top: 1px solid var(--color-border-subtle);
-  background-color: var(--color-white);
+  background-color: var(--color-bg-main);
 }
 
 .nav-menu {
@@ -585,7 +590,7 @@ button {
   top: 100%;
   left: 0;
   right: 0;
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   border-bottom: 1px solid var(--color-border);
   box-shadow: var(--shadow-dropdown);
   opacity: 0;
@@ -610,6 +615,11 @@ button {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 32px;
+}
+
+.mega-container-6 {
+  grid-template-columns: repeat(5, 1fr) 260px;
+  gap: 28px;
 }
 
 .mega-col-title {
@@ -708,7 +718,7 @@ button {
   bottom: 0;
   width: 100%;
   max-width: 380px;
-  background-color: var(--color-white);
+  background-color: var(--color-bg-main);
   z-index: 1001;
   transform: translateX(-100%);
   transition: transform var(--transition-normal);
@@ -750,13 +760,13 @@ button {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  background-color: var(--color-ivory);
+  background-color: var(--color-bg-main);
   color: var(--color-taupe);
   border-bottom: 2px solid transparent;
 }
 
 .drawer-tab.active {
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   color: var(--color-espresso);
   border-bottom-color: var(--color-gold);
 }
@@ -815,6 +825,26 @@ button {
   color: var(--color-espresso);
 }
 
+.drawer-submenu a.drawer-submenu-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 28px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-espresso);
+}
+
+.drawer-submenu .drawer-submenu {
+  background-color: var(--color-bg-light-pink);
+  padding: 4px 0 8px;
+}
+
+.drawer-submenu .drawer-submenu a {
+  padding: 8px 44px;
+  font-size: 0.82rem;
+}
+
 .drawer-utility-links {
   padding: 20px 24px;
   border-top: 1px solid var(--color-border);
@@ -871,7 +901,7 @@ button {
 }
 
 .search-modal-content {
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   width: 100%;
   max-width: 780px;
   padding: 36px;
@@ -879,6 +909,7 @@ button {
   position: relative;
   max-height: 85vh;
   overflow-y: auto;
+  border: 1px solid var(--color-border);
 }
 
 .search-header-row {
@@ -1222,7 +1253,7 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   color: var(--color-espresso);
   border: 1.5px solid var(--color-pink-dusty);
   border-radius: 50px;
@@ -1265,16 +1296,29 @@ button {
   text-transform: uppercase;
 }
 
+.floating-whatsapp {
+  bottom: 150px; /* Stacked cleanly above floating Instagram */
+}
+
+.floating-whatsapp .floating-instagram-icon {
+  background: #25D366;
+}
+
+.floating-whatsapp .floating-instagram-icon svg {
+  fill: var(--color-white);
+  stroke: none;
+}
+
 /* ==========================================================================
-   SCROLL TO TOP BUTTON (STACKED CLEANLY ABOVE INSTAGRAM SHORTCUT)
+   SCROLL TO TOP BUTTON (STACKED CLEANLY ABOVE FLOATING CONTACT SHORTCUTS)
    ========================================================================== */
 .scroll-top-btn {
   position: fixed;
   right: 28px;
-  bottom: 148px; /* Stacked cleanly above floating Instagram */
+  bottom: 212px; /* Stacked cleanly above floating WhatsApp & Instagram */
   width: 42px;
   height: 42px;
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   border: 1px solid var(--color-border);
   border-radius: 50%;
   display: flex;
@@ -1374,7 +1418,7 @@ button {
 }
 
 .quick-view-dialog {
-  background-color: var(--color-white);
+  background-color: var(--color-bg-light-pink);
   width: 100%;
   max-width: 960px;
   display: grid;
@@ -1383,6 +1427,7 @@ button {
   box-shadow: var(--shadow-dropdown);
   max-height: 90vh;
   overflow-y: auto;
+  border: 1px solid var(--color-border);
 }
 
 .quick-view-close {
@@ -1390,7 +1435,7 @@ button {
   top: 16px;
   right: 16px;
   z-index: 10;
-  background: var(--color-white);
+  background: var(--color-bg-main);
   width: 36px;
   height: 36px;
   border-radius: 50%;
